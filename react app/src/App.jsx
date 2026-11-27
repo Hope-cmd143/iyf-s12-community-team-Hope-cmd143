@@ -18,7 +18,7 @@ function App() {
         <div>
           <h1>welcome to community hub</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+             This is a place for all of us to share and help each other. 
           </p>
         </div>
         <button
