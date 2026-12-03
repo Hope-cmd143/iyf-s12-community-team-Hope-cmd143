@@ -8,4 +8,4 @@
   * Built the dynamic single-post view on `/posts/:id` utilizing `useParams`.
   * Added responsive CSS Module styling, post creation with `useNavigate`, debounced search, and persistent likes.
   * Executed the Lighthouse Accessibility audit, raising the score from 33/100 to 98/100.
-* **PR:** [Insert your PR link here]
+* **PR:** https://github.com/Hope-cmd143/iyf-s12-community-team-Hope-cmd143/pull/1
